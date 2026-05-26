@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "616379502388",
+    "firebase_url": "https://budgetbuddy-8089c-default-rtdb.firebaseio.com",
+    "project_id": "budgetbuddy-8089c",
+    "storage_bucket": "budgetbuddy-8089c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616379502388:android:87f753e3a38bbc11b01f61",
+        "android_client_info": {
+          "package_name": "com.example.budgetbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0DVwhruM6F8W5zZ6B_velQzP6NrEGZAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
